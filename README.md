@@ -4,6 +4,12 @@ Xposed / LSPosed module for customizing the Lockscreen and Always-On Display (AO
 
 Created by **suspect2xx**.
 
+## Preview
+
+![Clock styles](screenshots/styles.png)
+
+![AOD preview](screenshots/aod.png)
+
 ## Features
 
 - Brand-organized clock folders:
